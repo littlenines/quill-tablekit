@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.4] - 29-11-2026
+
+### Changed
+
+- Updated the development dependencies, including Vite, Vitest, ESLint, Prettier, jsdom 31 and @stylistic/eslint-plugin 6
+- Built and tested with pnpm 12 and Node 26
+- No changes to how the module works
+
 ## [0.1.3] - 12-10-2026
 
 ### Fixed
